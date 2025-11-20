@@ -1,0 +1,237 @@
+.nav{
+  background-color: #0B0B0B;
+  color: #FFFFFF;
+  font: Montserrat;
+  display: flex;
+  justify-content: right;
+  gap: 30px;
+  align-items: center;
+}
+
+.cont{
+  border-radius: 20px;
+  margin-right: 15px;
+  font: Montserrat;
+   padding: 10px;
+}
+
+.rh{
+font-family: 'Montserrat';
+}
+
+.wb{
+
+}
+
+.screen{
+ display: flex;
+ flex-direction: column;
+  gap: 40px;
+    background-image: url(./assets/entrepreneuretc.png);
+    background-position: center;
+    background-size: 100% 100%;
+  width: 98vw;
+  height: 120vh;
+  align-items: center;
+}
+
+.container{
+  
+  width: 80%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+
+}
+
+.side{
+  width: 100%;
+  height: 50px ;
+  display: flex;
+  justify-content: space-between;
+  margin:20px;
+  
+}
+
+.sideHeader{
+  display: flex;
+  color: #FFFFFF;
+  width: 40%;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.name{
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+   font-family: Raleway;
+   height: 80dvh;
+   align-items: center;
+}
+.end{
+  color: #909090;
+  font-family: Raleway;
+}
+
+.logo{
+  width: 100px;
+  height: 30px;
+  display: flex;
+  justify-content: space-between;
+ 
+}
+.berries{
+  background-color: #1D1D1D;
+  color: #FFFFFF;
+  width: 100dvw;
+  height: 250px;
+  font-family: Open Sans;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+
+}
+.beri{
+  margin: 0%;
+  font-family: Montserrat;
+ 
+}
+.smallberries{
+ width: 70%;
+ margin-left: 50px;
+}
+.more{
+  font-family: Montserrat;
+  width:139px;
+  background-color:#1D1D1D ;
+  color:#FFFFFF ;
+  border: 1px solid;
+  border-bottom-color:#1D1D1D ;
+  border-top-color: #1D1D1D;
+  border-left-color: #FFFFFF;
+  border-right-color:#FFFFFF;
+  padding: 5px;
+  text-align: center;
+}
+
+.abo{
+  font-family: Montserrat;
+  color: #000000;
+  border-top-color: #000000;
+  border-bottom-color:#000000 ;
+  border-left-color:#000000 ;
+  border-right-color:#000000 ;
+  border: 2px solid;
+  width:170px;
+  text-align: center;
+  margin: 0%;
+ 
+}
+
+.out{
+  background-color: #D7D7D7;
+  width: 100dvw;
+  height: 700px;
+  text-align: center;
+   display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+
+}
+.fzz{
+  width: 50%;
+  height: 40%;
+  display: flex;
+  justify-content:center;
+  
+
+}
+.rhz{
+  display: flex;
+  flex-direction: column;
+  justify-content: right;
+  gap: 10px;
+  align-items: center;
+}
+.these{
+  width: 50px;
+  height: 50px;
+
+}
+
+.want{
+  color: #909090;
+  margin: 0px;
+}
+.guy{
+  color: #909090;
+  margin: 0;
+}
+.first{
+
+}
+.lag{
+  width: 60%;
+  justify-content: center;
+}
+.re{
+  color: #909090;
+  text-align: center;
+  margin: 0;
+}
+.whit{
+  display: grid;
+  grid-template-columns: auto auto;
+  width: 80%;
+  gap: 150px;
+}
+.exple{
+  font-family: Montserrat;
+  border: 1px solid;
+  border-top:none;
+  border-bottom:none;
+  border-left-color:#000000 ;
+  border-right-color:#000000 ;
+  width:170px;
+  text-align: center;
+  margin: 0%;
+}
+.para{
+  width: 100%;
+  text-align: left;
+  color: #000000;
+  font-family: Open Sans;
+}
+.pg{
+  display: flex;
+  flex-direction: column;
+  
+ 
+}
+.three{
+  width: 100%;
+  text-align:left;
+  font-family: Montserrat;
+}
+.four{
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+  font-family: Montserrat;
+}
+.four1{
+  width: 90%;
+  text-align: left;
+   color: #000000;
+  font-family: Open Sans;
+}
+.nul{
+  width: 50%;
+  text-align:center;
+  color: #000000;
+  font-family: Open Sans;
+}
